@@ -1,0 +1,54 @@
+site_name: Электрик → Промышленная автоматика
+site_description: "Личная программа обучения: от электротехнического фундамента до PLC, частотников и HMI/SCADA"
+theme:
+  name: material
+  language: ru
+  palette:
+    - scheme: default
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/weather-night
+        name: Тёмная тема
+    - scheme: slate
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/weather-sunny
+        name: Светлая тема
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.top
+    - navigation.indexes
+    - toc.integrate
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+  icon:
+    repo: fontawesome/brands/github
+
+markdown_extensions:
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.tasklist:
+      custom_checkbox: true
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+  - pymdownx.details
+  - admonition
+  - attr_list
+
+nav:
+  - Главная: index.md
+  - "Месяц 1 — Фундамент": month-1.md
+  - "Месяц 2 — Схемы и двигатели": month-2.md
+  - "Месяц 3 — Датчики": month-3.md
+  - "Месяц 4 — PLC": month-4.md
+  - "Месяц 5 — Частотник, HMI, сети": month-5.md
+  - "Месяц 6 — Практика": month-6.md
+  - "ИИ и Claude Code": ai-and-code.md
