@@ -28,10 +28,16 @@ theme:
   icon:
     repo: fontawesome/brands/github
 
+extra_css:
+  - stylesheets/extra.css
+
 markdown_extensions:
   - tables
   - toc:
       permalink: true
+      slugify: !!python/object/apply:pymdownx.slugs.slugify
+        kwds:
+          case: lower
   - pymdownx.tasklist:
       custom_checkbox: true
   - pymdownx.superfences:
@@ -42,13 +48,17 @@ markdown_extensions:
   - pymdownx.details
   - admonition
   - attr_list
+  - md_in_html
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
 
 nav:
   - Главная: index.md
-  - "Месяц 1 — Фундамент": month-1.md
-  - "Месяц 2 — Схемы и двигатели": month-2.md
-  - "Месяц 3 — Датчики": month-3.md
-  - "Месяц 4 — PLC": month-4.md
-  - "Месяц 5 — Частотник, HMI, сети": month-5.md
-  - "Месяц 6 — Практика": month-6.md
+  - "Этап 1 — Фундамент": month-1.md
+  - "Этап 2 — Схемы и двигатели": month-2.md
+  - "Этап 3 — Датчики": month-3.md
+  - "Этап 4 — PLC": month-4.md
+  - "Этап 5 — Частотник, HMI, сети": month-5.md
+  - "Этап 6 — Практика": month-6.md
   - "ИИ и Claude Code": ai-and-code.md
