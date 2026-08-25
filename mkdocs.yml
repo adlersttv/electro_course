@@ -55,7 +55,12 @@ markdown_extensions:
 
 nav:
   - Главная: index.md
-  - "Этап 1 — Фундамент": month-1.md
+  - "Этап 1 — Фундамент":
+      - Обзор: stage-1/index.md
+      - "Блок 1: Электрические величины": stage-1/block-1.md
+      - "Блок 2: Закон Ома и цепи": stage-1/block-2.md
+      - "Блок 3: Переменный ток": stage-1/block-3.md
+      - "Блок 4: Трёхфазные системы": stage-1/block-4.md
   - "Этап 2 — Схемы и двигатели": month-2.md
   - "Этап 3 — Датчики": month-3.md
   - "Этап 4 — PLC": month-4.md

@@ -10,7 +10,7 @@ hide:
 
 ### Личная программа: от базовой электротехники до PLC, частотников и диагностики промышленного оборудования
 
-[Начать с этапа 1 :material-arrow-right:](month-1.md){ .md-button .md-button--primary }
+[Начать с этапа 1 :material-arrow-right:](stage-1/index.md){ .md-button .md-button--primary }
 [Смотреть все этапы](#этапы-программы){ .md-button }
 
 </div>
@@ -83,7 +83,7 @@ hide:
 
     Электрические величины, закон Ома, переменный ток, трёхфазные системы.
 
-    [:octicons-arrow-right-24: Открыть](month-1.md)
+    [:octicons-arrow-right-24: Открыть](stage-1/index.md)
 
 -   __Этап 2 — Схемы и двигатели__
 
@@ -144,6 +144,6 @@ graph LR
 
 ### Готов начать?
 
-[Перейти к этапу 1 :material-arrow-right:](month-1.md){ .md-button .md-button--primary }
+[Перейти к этапу 1 :material-arrow-right:](stage-1/index.md){ .md-button .md-button--primary }
 
 </div>
