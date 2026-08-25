@@ -57,7 +57,7 @@ hide:
 
 -   :material-engine: Двигатели и способы управления ими
 
--   :material-toolbox-outline: Устройство шкафа автоматики
+-   :material-cabinet-file: Устройство шкафа автоматики
 
 -   :material-chip: Архитектура PLC и Ladder Logic
 
